@@ -4,6 +4,8 @@
 
 TerraSense is a farmer-facing decision-support web application featuring an interactive 2.5D/3D "Civilization-style" parcel viewer. It fuses Earth Observation and soil/terrain datasets with a hybrid physics-and-ML state-transition model to divide a field into micro-management zones, forecast 24-month soil-moisture and evaporative-stress trajectories (12 months historical + 12 months forecast), surface bare-ground and heat/water stress risks, and rank crop-rotation strategies tailored to a farmer's own equipment, rotation history, market prices, and risk tolerance.
 
+[Demo](https://youtu.be/zHlkXEIaFDE)
+
 ---
 
 ## Table of Contents
